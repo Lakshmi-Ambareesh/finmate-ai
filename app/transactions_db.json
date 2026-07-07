@@ -1,0 +1,63 @@
+{
+    "balance": 24550.0,
+    "budgets": {
+        "Food": {
+            "limit": 5000.0,
+            "spent": 1650.0
+        },
+        "Shopping": {
+            "limit": 3000.0,
+            "spent": 800.0
+        },
+        "Travel": {
+            "limit": 4000.0,
+            "spent": 1500.0
+        },
+        "Bills": {
+            "limit": 10000.0,
+            "spent": 5000.0
+        },
+        "Entertainment": {
+            "limit": 2000.0,
+            "spent": 450.0
+        },
+        "Healthcare": {
+            "limit": 5000.0,
+            "spent": 0.0
+        },
+        "Education": {
+            "limit": 10000.0,
+            "spent": 2500.0
+        },
+        "Others": {
+            "limit": 2000.0,
+            "spent": 300.0
+        }
+    },
+    "transactions": [
+        {
+            "amount": 450.0,
+            "merchant": "Domino's",
+            "category": "Food",
+            "date": "2026-07-01"
+        },
+        {
+            "amount": 1200.0,
+            "merchant": "Gas Station",
+            "category": "Travel",
+            "date": "2026-07-01"
+        },
+        {
+            "amount": 450.0,
+            "merchant": "Pizza",
+            "category": "Food",
+            "date": "2026-07-03"
+        }
+    ],
+    "saving_goals": {
+        "New Laptop": {
+            "target": 45000.0,
+            "current": 35000.0
+        }
+    }
+}
